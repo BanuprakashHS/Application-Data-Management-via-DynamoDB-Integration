@@ -14,9 +14,9 @@
 
 # Technology Stack
 - Amazon DynamoDB (NoSQL Database)
-AWS SDK for JavaScript (Node.js)
-Node.js backend scripts
-JavaScript frontend integration with DynamoDB APIs
+- AWS SDK for JavaScript (Node.js)
+- Node.js backend scripts
+- JavaScript frontend integration with DynamoDB APIs
 
 # Table Design
 - Table Name: BirdSightings (or your custom table name)
