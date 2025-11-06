@@ -1,0 +1,74 @@
+[
+    {
+        "student_name_str": "John Stiles",
+        "bird_name_str": "Blue Jay",
+        "count_int": 4,
+        "location_str": "Home",
+        "date_str": "2021-12-9",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Marcia Oliveira",
+        "bird_name_str": "Northern Cardinal",
+        "count_int": 2,
+        "location_str": "Park",
+        "date_str": "2021-12-9",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Mateo Jackson",
+        "bird_name_str": "Northern Cardinal",
+        "count_int": 1,
+        "location_str": "Lake",
+        "date_str": "2021-12-12",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Ana Silva",
+        "bird_name_str": "Blue Jay",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2021-12-10",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Nikhil Jayashankar",
+        "bird_name_str": "Northern Cardinal",
+        "count_int": 2,
+        "location_str": "Park",
+        "date_str": "2021-12-10",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Arnav Desai",
+        "bird_name_str": "Mourning Dove",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2021-12-12",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Ana Silva",
+        "bird_name_str": "Northern Cardinal",
+        "count_int": 1,
+        "location_str": "Park",
+        "date_str": "2021-12-10",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Nikhil Jayashankar",
+        "bird_name_str": "Eastern Screech Owl",
+        "count_int": 1,
+        "location_str": "Lake",
+        "date_str": "2021-12-10",
+        "class_level_str": "4th Grade"
+    },
+    {
+        "student_name_str": "Arnav Desai",
+        "bird_name_str": "European Starling",
+        "count_int": 13,
+        "location_str": "Home",
+        "date_str": "2021-12-17",
+        "class_level_str": "4th Grade"
+    }
+    ]

@@ -1,0 +1,8 @@
+var CONFIG = {};
+CONFIG.BASE_NODE_SERVER_STR = "https://d23mmg5iqbinvt.cloudfront.net";
+CONFIG.COGNITO_DOMAIN_STR = "e07b96b2-f456-49a9-a20c-7b2aa793fd6f";
+CONFIG.COGNITO_USER_POOL_ID_STR = "us-east-1_sRJxv0yC8";
+CONFIG.COGNITO_USER_POOL_CLIENT_ID_STR = "27qjmia1423tm450t91lb8pllg";
+CONFIG.CLOUDFRONT_DISTRO_STR = "d23mmg5iqbinvt";
+CONFIG.COGNITO_IDENTITY_POOL_ID_STR = "<cognito-identity-pool-id>";
+

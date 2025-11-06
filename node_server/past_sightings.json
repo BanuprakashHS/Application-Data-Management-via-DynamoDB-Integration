@@ -1,0 +1,202 @@
+[
+    {
+        "student_name_str": "Li Juan",
+        "bird_name_str": "American Crow",
+        "count_int": 3,
+        "location_str": "park",
+        "date_str": "2021-12-10",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Li Juan",
+        "bird_name_str": "Baltimore Oriole",
+        "count_int": 1,
+        "location_str": "Home",
+        "date_str": "2021-12-13",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "teststudent",
+        "bird_name_str": "Barn Owl",
+        "count_int": 1,
+        "location_str": "Lake",
+        "date_str": "2022-1-29",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "American Goldfinch",
+        "count_int": 5,
+        "location_str": "park",
+        "date_str": "2021-12-13",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Maria Garcia",
+        "bird_name_str": "Cedar Waxwing",
+        "count_int": 11,
+        "location_str": "Home",
+        "date_str": "2021-12-11",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Nikki Wolf",
+        "bird_name_str": "House Wren",
+        "count_int": 3,
+        "location_str": "Home",
+        "date_str": "2021-12-13",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "Cedar Waxwing",
+        "count_int": 5,
+        "location_str": "Home",
+        "date_str": "2021-12-14",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "American Kestrel",
+        "count_int": 5,
+        "location_str": "Lake",
+        "date_str": "2021-01-29",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Maria Garcia",
+        "bird_name_str": "Eastern Bluebird",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2021-02-20",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Nikki Wolf",
+        "bird_name_str": "House Wren",
+        "count_int": 5,
+        "location_str": "Home",
+        "date_str": "2021-01-30",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "Eastern Screech Owl",
+        "count_int": 1,
+        "location_str": "Home",
+        "date_str": "2021-02-14",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Maria Garcia",
+        "bird_name_str": "Northern Cardinal",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2021-02-18",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Nikki Wolf",
+        "bird_name_str": "Red-winged Blackbird",
+        "count_int": 5,
+        "location_str": "Home",
+        "date_str": "2021-01-15",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Li Juan",
+        "bird_name_str": "Tufted Titmouse",
+        "count_int": 1,
+        "location_str": "Home",
+        "date_str": "2021-12-30",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Li Juan",
+        "bird_name_str": "American Crow",
+        "count_int": 3,
+        "location_str": "Park",
+        "date_str": "2021-12-13",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Li Juan",
+        "bird_name_str": "Northern Cardinal",
+        "count_int": 1,
+        "location_str": "Home",
+        "date_str": "2021-12-15",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Maria Garcia",
+        "bird_name_str": "Barn Owl",
+        "count_int": 1,
+        "location_str": "Lake",
+        "date_str": "2022-1-30",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "Song Sparrow",
+        "count_int": 5,
+        "location_str": "Park",
+        "date_str": "2021-12-17",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Maria Garcia",
+        "bird_name_str": "Mourning Dove",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2021-12-19",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Nikki Wolf",
+        "bird_name_str": "House Wren",
+        "count_int": 5,
+        "location_str": "Home",
+        "date_str": "2021-12-19",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "European Starling",
+        "count_int": 4,
+        "location_str": "Home",
+        "date_str": "2022-01-14",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "American Kestrel",
+        "count_int": 5,
+        "location_str": "Lake",
+        "date_str": "2022-01-30",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Maria Garcia",
+        "bird_name_str": "Eastern Bluebird",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2022-02-21",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Nikki Wolf",
+        "bird_name_str": "House Wren",
+        "count_int": 2,
+        "location_str": "Home",
+        "date_str": "2022-02-05",
+        "class_level_str": "3rd Grade"
+    },
+    {
+        "student_name_str": "Jorge Souza",
+        "bird_name_str": "American Crow",
+        "count_int": 5,
+        "location_str": "Park",
+        "date_str": "2022-02-14",
+        "class_level_str": "3rd Grade"
+    }
+]
